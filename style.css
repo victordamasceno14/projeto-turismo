@@ -1,0 +1,42 @@
+:root {
+    font-family: "Open Sans", sans-serif;
+}
+/* .main { 
+    max-width: 1120px;
+    margin: 0 auto;
+}*/
+body {
+    background: #F5F4F0;
+}
+.topo {
+    padding-top: 88px;
+    padding-left: 80px;
+    padding-right: 80px;
+}
+.descritivo {
+    color: #e1624f;
+    font-weight: bold;
+    font-size: 16px;
+}
+h1 {
+    padding-top: 8px;
+    font-size: 36px;
+}
+.topo img {
+    width: 100%;
+    margin-top: 40px;
+    border-radius: 24px;
+    
+}
+.subtitulo {
+    text-align: center;
+    font-size: 16px;
+    padding-top: 24px;
+    padding-bottom: 44px;
+}
+.destinos {
+    padding-top: 64px;
+    padding-left: 80px;
+    padding-right: 80px;
+
+}
