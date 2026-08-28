@@ -87,3 +87,21 @@ li::marker {
 .orcamento {
     color: #e95e10;
 }
+.locais hr {
+    margin-top: 40px;
+    margin-left:80px ;
+    margin-right: 80px;
+
+}
+.final p {
+    text-align: center;
+    margin-top: 40px;
+    margin-left:80px ;
+    margin-right: 80px;
+    font-size: 16px;
+}
+footer {
+    text-align: center;
+    margin-top: 65px;
+    font-weight: bolder;
+}
