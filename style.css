@@ -40,3 +40,50 @@ h1 {
     padding-right: 80px;
 
 }
+h2 {
+    font-size: 32px;
+    margin-top: 2px;
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+.locais img {
+    margin-top: 64px;
+    width: calc(100% - 160px);
+    margin-left: 80px;
+    margin-right: 80px;
+    border-radius: 24px;
+}
+h3 {
+    margin-top: 20px;
+    margin-left: 80px;
+}
+.locais p {
+     margin-left: 80px;
+     margin-top: 4px;
+}
+ul {
+    margin-left: 40px;
+    font-weight: bold;
+}
+li {
+    margin-left: 30px;
+    color: #0c51a7;
+}
+li::marker {
+    color: black;
+}
+.local2 img {
+    margin-top: 48px;
+}
+.local3 img {
+    margin-top: 48px;
+}
+.casais {
+    color: #591b98;
+}
+.familias {
+    color: #e5245e;
+}
+.orcamento {
+    color: #e95e10;
+}
